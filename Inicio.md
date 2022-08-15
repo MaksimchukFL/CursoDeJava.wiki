@@ -1,1 +1,1 @@
-Bienvenido a la wiki de CursoDeJava!
+¡Bienvenido a la wiki de CursoDeJava!

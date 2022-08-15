@@ -1,0 +1,11 @@
+1. ¿Qué es la programación orientada a objetos?
+Es un **paradigma de programación** . Utiliza el concepto de **clases** , que son "plantillas" que se utilizan para representar entidades o conceptos generalizados, como los sustantivos en el lenguaje, de las cuales surgen los **objetos** , o instancias de clase, que están provistos de un conjunto de datos y métodos, que representan a los objetos reales del mundo que nos rodea, o a los objetos internos del sistema.
+2. ¿Cuáles son los pilares de la programación orientada a objetos?
+**-Abstracción** :Denota las características esenciales de cada objeto, capturando sus comportamientos. Permite armar un conjunto de clases que permiten modelar la realidad o el problema que debe solucionarse.
+**-Encapsulamiento** :Reúne todos los elementos que se consideran pertenecientes a la misma entidad al mismo nivel de abstracción. Aumenta la cohesión de los elementos del sistema.
+**-Principio de ocultación** :Cada objeto permanece aislado del exterior, y cada tipo de objeto expone una "interfaz" a otros objetos que interactúan con la clase. Las propiedades de un objeto están protegidas a ser modificadas por quien no tenga derecho a acceder a ellas.
+**-Polimorfismo** :Comportamientos diferentes asociados a objetos distintos pueden compartir nombre. Al llamarlos por tal nombre se utilizará el comportamiento que corresponde al objeto que se esté usando.
+**-Sobrecarga de operadores** :Un mismo objeto permite asociar más argumentos o parámetros a los métodos y funciones que tiene definido por la herencia.
+**-Herencia** :Las clases se relacionan entre sí formando una jerarquía de clasificación. Los objetos heredan las propiedades y el comportamiento de todas las clases a las que pertenecen.
+**-Modularidad** :Permite subdividir una aplicación en partes pequeñas. (¡Divide y vencerás!). Cada una de ellas debe ser tan independiente como sea posible de la aplicación en sí y de las partes resultantes.
+**-Recolección de basura (Propio de Java o C#)** :Es una técnica por la cual el entorno de objetos se encarga de destruir automáticamente, y por lo tanto, desvincular la memoria asociada a los objetos que hayan quedado sin ninguna referencia a ellos. 
